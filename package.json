@@ -1,0 +1,7 @@
+{
+  "name": "certified-npcs",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=24" },
+  "dependencies": { "discord.js": "^14", "express": "^5" }
+}
